@@ -33,6 +33,12 @@ Licensed under GNU AGPL v3.0
 
 Named after **Airborne Early Warning and Control System (AEWACS)** radar aircraft that maintain persistent, all-altitude situational awareness across an entire theater, **AEWACS** brings that same single-pane-of-glass discipline to cyber defense and global operations. Modern Security Operations Centers (SOCs) suffer from tab fatigue and fragmented telemetry. **AEWACS** solves this by fusing **11 concurrent intelligence collectors** — tracking BGP routing hijacks, nation-scale internet outages, active vulnerability exploitation, ransomware campaigns, seismic shocks, solar storms, and orbital tracks — into a single low-latency **3D MapLibre command globe**.
 
+<div align="center">
+  <img src="assets/aewacs-console.png" alt="AEWACS 3D Globe Command Console Preview" width="92%" />
+  <br />
+  <sub><i>3D MapLibre GL command console concept featuring global threat overlays, BGP arcs, and real-time telemetry panels.</i></sub>
+</div>
+
 ---
 
 ## ⚡ Tactical Capabilities
@@ -50,6 +56,12 @@ Named after **Airborne Early Warning and Control System (AEWACS)** radar aircraf
 ---
 
 ## 🧭 Command Architecture
+
+<div align="center">
+  <img src="assets/aewacs-architecture.png" alt="AEWACS System Architecture Diagram" width="92%" />
+  <br />
+  <sub><i>Isometric data-flow architecture: 11 external feeds → Go 1.25+ collector core → PostgreSQL 18 & Redis 7 → WebSocket fan-out.</i></sub>
+</div>
 
 **Pipeline Flow:** `11 External Intelligence Feeds` (DShield, CF Radar, NVD, CISA KEV, ransomware.live, Coinbase, USGS, NOAA, GDELT, ISS, AbuseIPDB) → `Go 1.25+ Backend` (`errgroup` Collector Fleet + Circuit Breakers → In-Process Event Bus & Rules Engine → Telegram / Discord / Chimes via AES-256) → `PostgreSQL 18 (BRIN Time-Series Store)` + `Redis 7 (Cache & Deduplication)` → `WebSocket Fan-Out (coder/websocket)` → `React 19 + TypeScript 5.9 Console` (`3D MapLibre GL Globe • D3 • Zustand`).
 
@@ -73,14 +85,22 @@ Named after **Airborne Early Warning and Control System (AEWACS)** radar aircraf
 
 ---
 
-## 🏗️ Tech Stack
+## 🏗️ Tech Stack & Tooling
 
-| Layer | Technologies |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=go,react,ts,vite,sass,postgres,redis,docker,nginx,cloudflare,git,linux&theme=dark" alt="AEWACS Tech Stack Icons" />
+
+</div>
+
+<br />
+
+| Layer | Tools & Labels |
 | :--- | :--- |
-| **Backend** | Go 1.25+, `chi` v5, `coder/websocket`, `pgx` / `pgxpool`, `goose` migrations, `errgroup`, Argon2id, JWT (Ed25519) |
-| **Frontend** | React 19, TypeScript 5.9, Vite (`rolldown-vite`), TanStack Query v5, Zustand, MapLibre GL, D3, SCSS Modules |
-| **Data & Cache** | PostgreSQL 18 (BRIN time-series indexes), Redis 7 |
-| **Infrastructure** | Docker Compose, Nginx reverse proxy, Cloudflare Tunnel (prod), multi-stage builds, `air` live reload |
+| **Backend** | ![Go](https://img.shields.io/badge/Go_1.25+-04120e?style=flat-square&logo=go&logoColor=00ff9c&labelColor=08241b) ![Chi](https://img.shields.io/badge/Chi_v5-04120e?style=flat-square&logo=go&logoColor=00ff9c&labelColor=08241b) ![WebSocket](https://img.shields.io/badge/coder/websocket-04120e?style=flat-square&logo=socketdotio&logoColor=00ff9c&labelColor=08241b) ![Argon2id](https://img.shields.io/badge/Argon2id_%2B_Ed25519-04120e?style=flat-square&logo=letsencrypt&logoColor=00ff9c&labelColor=08241b) |
+| **Frontend** | ![React](https://img.shields.io/badge/React_19-04120e?style=flat-square&logo=react&logoColor=00ff9c&labelColor=08241b) ![TypeScript](https://img.shields.io/badge/TypeScript_5.9-04120e?style=flat-square&logo=typescript&logoColor=00ff9c&labelColor=08241b) ![Vite](https://img.shields.io/badge/Vite-04120e?style=flat-square&logo=vite&logoColor=00ff9c&labelColor=08241b) ![TanStack](https://img.shields.io/badge/TanStack_Query_v5-04120e?style=flat-square&logo=reactquery&logoColor=00ff9c&labelColor=08241b) ![MapLibre](https://img.shields.io/badge/MapLibre_GL-04120e?style=flat-square&logo=mapbox&logoColor=00ff9c&labelColor=08241b) ![D3](https://img.shields.io/badge/D3.js-04120e?style=flat-square&logo=d3dotjs&logoColor=00ff9c&labelColor=08241b) ![Sass](https://img.shields.io/badge/SCSS_Modules-04120e?style=flat-square&logo=sass&logoColor=00ff9c&labelColor=08241b) |
+| **Data & Cache** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_18_(BRIN)-04120e?style=flat-square&logo=postgresql&logoColor=00ff9c&labelColor=08241b) ![Redis](https://img.shields.io/badge/Redis_7-04120e?style=flat-square&logo=redis&logoColor=00ff9c&labelColor=08241b) ![Goose](https://img.shields.io/badge/Goose_Migrations-04120e?style=flat-square&logo=databricks&logoColor=00ff9c&labelColor=08241b) |
+| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker_Compose-04120e?style=flat-square&logo=docker&logoColor=00ff9c&labelColor=08241b) ![Nginx](https://img.shields.io/badge/Nginx-04120e?style=flat-square&logo=nginx&logoColor=00ff9c&labelColor=08241b) ![Cloudflare](https://img.shields.io/badge/Cloudflare_Tunnel-04120e?style=flat-square&logo=cloudflare&logoColor=00ff9c&labelColor=08241b) ![Linux](https://img.shields.io/badge/Linux-04120e?style=flat-square&logo=linux&logoColor=00ff9c&labelColor=08241b) ![Git](https://img.shields.io/badge/Git-04120e?style=flat-square&logo=git&logoColor=00ff9c&labelColor=08241b) |
 
 ---
 
