@@ -21,6 +21,7 @@ WORKDIR /app
 RUN apk add --no-cache ca-certificates tzdata
 
 COPY --from=builder /app/server /app/server
+COPY --from=builder /app/config.yaml /app/config.yaml
 COPY --from=builder /app/migrations /app/migrations
 
 # Render sets PORT automatically
