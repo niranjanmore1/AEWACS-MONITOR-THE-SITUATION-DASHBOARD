@@ -5,7 +5,7 @@ Licensed under GNU AGPL v3.0
 
 <div align="center">
 
-<img src="assets/aewacs-banner.png" alt="AEWACS Airborne Warning & Control System Banner" width="100%" />
+<img src="assets/aewacs-banner.svg" alt="AEWACS Airborne Warning & Control System Banner" width="100%" />
 
 <br />
 
