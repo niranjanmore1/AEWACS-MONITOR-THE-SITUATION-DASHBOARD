@@ -18,5 +18,4 @@ Licensed under GNU AGPL v3.0
   <a href="https://go.dev"><img src="https://img.shields.io/badge/GO-1.25%2B-04120e?style=for-the-badge&logo=go&logoColor=00ff9c&labelColor=08241b&color=1f6b54" alt="Go 1.25+" /></a>
   <a href="https://react.dev"><img src="https://img.shields.io/badge/REACT-19-04120e?style=for-the-badge&logo=react&logoColor=00ff9c&labelColor=08241b&color=1f6b54" alt="React 19" /></a>
   <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TYPESCRIPT-5.9-04120e?style=for-the-badge&logo=typescript&logoColor=00ff9c&labelColor=08241b&color=1f6b54" alt="TypeScript 5.9" /></a>
-  <a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/POSTGRESQL-18-04120e?style=for-the-badge&logo=postgresql&logoColor=00ff9c&labelColor=08241b&color=1f6b54" alt="PostgreSQL 18" /></a>
-  <a href="
+  <a href="https://www.postgresql.org"><img src="
