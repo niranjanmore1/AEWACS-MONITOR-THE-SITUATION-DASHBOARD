@@ -34,9 +34,9 @@ Licensed under GNU AGPL v3.0
 Named after **Airborne Early Warning and Control System (AEWACS)** radar aircraft that maintain persistent, all-altitude situational awareness across an entire theater, **AEWACS** brings that same single-pane-of-glass discipline to cyber defense and global operations. Modern Security Operations Centers (SOCs) suffer from tab fatigue and fragmented telemetry. **AEWACS** solves this by fusing **11 concurrent intelligence collectors** — tracking BGP routing hijacks, nation-scale internet outages, active vulnerability exploitation, ransomware campaigns, seismic shocks, solar storms, and orbital tracks — into a single low-latency **3D MapLibre command globe**.
 
 <div align="center">
-  <img src="assets/aewacs-console.png" alt="AEWACS 3D Globe Command Console Preview" width="92%" />
+  <img src="assets/aewacs-console.svg" alt="AEWACS Animated 3D Globe Command Console" width="96%" />
   <br />
-  <sub><i>3D MapLibre GL command console concept featuring global threat overlays, BGP arcs, and real-time telemetry panels.</i></sub>
+  <sub><i>Animated 3D MapLibre GL command console featuring live radar sweep, BGP arcs, world clocks, and real-time telemetry feeds.</i></sub>
 </div>
 
 ---
@@ -58,9 +58,9 @@ Named after **Airborne Early Warning and Control System (AEWACS)** radar aircraf
 ## 🧭 Command Architecture
 
 <div align="center">
-  <img src="assets/aewacs-architecture.png" alt="AEWACS System Architecture Diagram" width="92%" />
+  <img src="assets/aewacs-architecture.svg" alt="AEWACS Animated System Architecture Pipeline" width="96%" />
   <br />
-  <sub><i>Isometric data-flow architecture: 11 external feeds → Go 1.25+ collector core → PostgreSQL 18 & Redis 7 → WebSocket fan-out.</i></sub>
+  <sub><i>Animated data-flow pipeline: 11 external feeds → Go 1.25+ collector core → PostgreSQL 18 & Redis 7 → WebSocket fan-out.</i></sub>
 </div>
 
 **Pipeline Flow:** `11 External Intelligence Feeds` (DShield, CF Radar, NVD, CISA KEV, ransomware.live, Coinbase, USGS, NOAA, GDELT, ISS, AbuseIPDB) → `Go 1.25+ Backend` (`errgroup` Collector Fleet + Circuit Breakers → In-Process Event Bus & Rules Engine → Telegram / Discord / Chimes via AES-256) → `PostgreSQL 18 (BRIN Time-Series Store)` + `Redis 7 (Cache & Deduplication)` → `WebSocket Fan-Out (coder/websocket)` → `React 19 + TypeScript 5.9 Console` (`3D MapLibre GL Globe • D3 • Zustand`).
