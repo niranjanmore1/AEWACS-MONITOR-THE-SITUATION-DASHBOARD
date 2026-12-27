@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030908" />
+      <stop offset="50%" stop-color="#061210" />
+      <stop offset="100%" stop-color="#020706" />
+    </linearGradient>
+
+    
+    <linearGradient id="panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a1916" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#050e0c" stop-opacity="0.96" />
+    </linearGradient>
+
+    
+    <radialGradient id="globeGlow" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#00ff9c" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#00ff9c" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#00ff9c" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff9c" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#00ff9c" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="glowG" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowR" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="globeClip">
+      <circle cx="600" cy="312" r="168" />
+    </clipPath>
+
+    <clipPath id="tickerClip">
+      <rect x="20" y="558" width="1160" height="24" />
+    </clipPath>
+  </defs>
+
+  
+  <rect width="1200" height="620" rx="14" fill="url(#bg)" stroke="#1a4d3f" stroke-width="2" />
+  <rect x="8" y="8" width="1184" height="604" rx="10" fill="none" stroke="#0d2e24" stroke-width="1" />
+
+  
+  <rect x="12" y="12" width="1176" height="32" rx="4" fill="#071512" stroke="#163d32" />
+  <text x="26" y="32" fill="#e6fff5" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="1.2">MONITORING THE SITUATION</text>
+  <circle cx="510" cy="28" r="3.5" fill="#00ff9c">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.3s" repeatCount="indefinite" />
+  </circle>
+  <text x="522" y="32" fill="#00ff9c" font-family="monospace" font-size="10.5" font-weight="bold" letter-spacing="1">AEWACS // ALL-ALTITUDE GLOBAL SWEEP ACTIVE</text>
+
+  
+  <rect x="12" y="48" width="1176" height="24" fill="#040c0a" stroke="#12332a" />
+  <g font-family="monospace" font-size="9.5" fill="#7be3bc" letter-spacing="0.6">
+    <text x="26" y="63">NEW YORK 12:01:43</text>
+    <text x="175" y="63">LOS ANGELES 09:01:43</text>
+    <text x="345" y="63">SÃO PAULO 14:01:43</text>
+    <text x="505" y="63">MOSCOW 20:01:43</text>
+    <text x="650" y="63">DUBAI 21:01:43</text>
+    <text x="790" y="63">MUMBAI 22:31:43</text>
+    <text x="935" y="63">TOKYO 02:01:43</text>
+    <text x="1070" y="63">SYDNEY 04:01:43</text>
+  </g>
+
+  
+  <g transform="translate(18, 82)" font-family="monospace">
+    
+    <rect width="276" height="86" rx="4" fill="url(#panel)" stroke="#163d32" />
+    <text x="12" y="19" fill="#9fbdb2" font-size="10" font-weight="bold">BTC / USD</text>
+    <text x="264" y="19" text-anchor="end" fill="#00ff9c" font-size="9">LIVE</text>
+    <text x="12" y="52" fill="#ebfff7" font-size="26" font-weight="bold">49,853.75</text>
+    <text x="165" y="52" fill="#6b8f83" font-size="10">USD</text>
+    <text x="12" y="72" fill="#00ff9c" font-size="10">1H  ▲ 0.08 %</text>
+    <polyline points="175,68 195,62 215,66 235,54 258,58" fill="none" stroke="#00ff9c" stroke-width="1.5" />
+
+    
+    <rect y="94" width="276" height="84" rx="4" fill="url(#panel)" stroke="#163d32" />
+    <text x="12" y="113" fill="#9fbdb2" font-size="10" font-weight="bold">ETH / USD</text>
+    <text x="264" y="113" text-anchor="end" fill="#00ff9c" font-size="9">LIVE</text>
+    <text x="12" y="145" fill="#ebfff7" font-size="25" font-weight="bold">1,593.24</text>
+    <text x="150" y="145" fill="#6b8f83" font-size="10">USD</text>
+    <text x="12" y="165" fill="#ff5e5e" font-size="10">1H  ▼ 0.01 %</text>
+    <polyline points="175,152 195,158 215,154 235,163 258,160" fill="none" stroke="#ff5e5e" stroke-width="1.5" />
+
+    
+    <rect y="186" width="276" height="88" rx="4" fill="url(#panel)" stroke="#163d32" />
+    <text x="12" y="205" fill="#9fbdb2" font-size="10" font-weight="bold">SPACE WX · SWPC</text>
+    <text x="264" y="205" text-anchor="end" fill="#fbbf24" font-size="9">NOAA</text>
+    <text x="12" y="227" fill="#6b8f83" font-size="9.5">KP INDEX</text>
+    <text x="112" y="227" fill="#ebfff7" font-size="10">1.0</text>
+    <rect x="160" y="218" width="10" height="10" fill="#00ff9c" />
+    <rect x="173" y="218" width="10" height="10" fill="#00ff9c" opacity="0.4" />
+    <rect x="186" y="218" width="10" height="10" fill="#163d32" />
+    <rect x="199" y="218" width="10" height="10" fill="#163d32" />
+    <text x="12" y="246" fill="#6b8f83" font-size="9.5">SOLAR WIND</text>
+    <text x="112" y="246" fill="#7be3bc" font-size="10">378 km/s</text>
+    <text x="195" y="246" fill="#7be3bc" font-size="10">0.91 p/cc</text>
+    <text x="12" y="264" fill="#6b8f83" font-size="9.5">X-RAY FLUX</text>
+    <text x="112" y="264" fill="#fbbf24" font-size="10">4.3e-7</text>
+    <text x="195" y="264" fill="#ebfff7" font-size="10">B4.3</text>
+
+    
+    <rect y="282" width="276" height="84" rx="4" fill="url(#panel)" stroke="#163d32" />
+    <text x="12" y="301" fill="#9fbdb2" font-size="10" font-weight="bold">ISS · POSITION</text>
+    <text x="264" y="301" text-anchor="end" fill="#00ff9c" font-size="9">10s</text>
+    <text x="12" y="323" fill="#6b8f83" font-size="9.5">LAT, LON</text>
+    <text x="112" y="323" fill="#00ff9c" font-size="10">34.32°, 103.16°</text>
+    <text x="12" y="341" fill="#6b8f83" font-size="9.5">ALTITUDE</text>
+    <text x="112" y="341" fill="#ebfff7" font-size="10">422 km</text>
+    <text x="12" y="359" fill="#6b8f83" font-size="9.5">VELOCITY</text>
+    <text x="112" y="359" fill="#ebfff7" font-size="10">27,651 km/h</text>
+
+    
+    <rect y="374" width="276" height="92" rx="4" fill="url(#panel)" stroke="#163d32" />
+    <text x="12" y="393" fill="#9fbdb2" font-size="10" font-weight="bold">USGS · QUAKES</text>
+    <text x="264" y="393" text-anchor="end" fill="#4fd1a5" font-size="9">M2.5+</text>
+    <g font-size="9.5">
+      <text x="12" y="414" fill="#fbbf24">4.5</text><text x="42" y="414" fill="#c7e3d9">68km ESE of Maleyevsk</text><text x="264" y="414" text-anchor="end" fill="#6b8f83">3h</text>
+      <text x="12" y="431" fill="#fbbf24">4.8</text><text x="42" y="431" fill="#c7e3d9">17km WSW of Orkney</text><text x="264" y="431" text-anchor="end" fill="#6b8f83">2d</text>
+      <text x="12" y="448" fill="#00ff9c">3.6</text><text x="42" y="448" fill="#c7e3d9">21km SE of Pinnacles, CA</text><text x="264" y="448" text-anchor="end" fill="#6b8f83">2d</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(600, 312)">
+    
+    <circle r="218" fill="url(#globeGlow)" />
+    <circle r="196" fill="none" stroke="#16473a" stroke-width="1" stroke-dasharray="4 6" />
+    <circle r="176" fill="none" stroke="#00ff9c" stroke-width="1" opacity="0.45" />
+    <circle r="168" fill="#04100d" stroke="#00ff9c" stroke-width="1.5" opacity="0.9" />
+
+    
+    <g fill="none" stroke="#155745" stroke-width="0.9" opacity="0.75">
+      <ellipse rx="168" ry="42" />
+      <ellipse rx="168" ry="92" />
+      <ellipse rx="168" ry="136" />
+      <ellipse rx="46" ry="168" />
+      <ellipse rx="102" ry="168" />
+      <ellipse rx="146" ry="168" />
+      <line x1="-168" y1="0" x2="168" y2="0" />
+      <line x1="0" y1="-168" x2="0" y2="168" />
+    </g>
+
+    
+    <ellipse rx="205" ry="58" fill="none" stroke="#00ff9c" stroke-width="1" stroke-dasharray="6 4" opacity="0.55" transform="rotate(-18)" />
+
+    
+    <path d="M -88 -42 Q -10 -120, 74 -34" fill="none" stroke="#ff4d4d" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.9" />
+    <path d="M -42 68 Q 30 0, 96 -62" fill="none" stroke="#fbbf24" stroke-width="1.3" stroke-dasharray="4 4" opacity="0.8" />
+    <path d="M -110 18 Q -15 -30, 58 46" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.7" />
+
+    
+    <g filter="url(#glowR)">
+      <circle cx="-88" cy="-42" r="4" fill="#ff4d4d">
+        <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="-88" cy="-42" r="10" fill="none" stroke="#ff4d4d" stroke-width="1">
+        <animate attributeName="r" values="4;18" dur="1.8s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="74" cy="-34" r="3.5" fill="#ff4d4d" />
+    </g>
+
+    <g filter="url(#glowG)">
+      <circle cx="58" cy="46" r="3.5" fill="#00ff9c">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="-42" cy="68" r="3.5" fill="#fbbf24" />
+      <circle cx="96" cy="-62" r="3" fill="#00ff9c" />
+    </g>
+  </g>
+
+  
+  <g clip-path="url(#globeClip)">
+    <g transform="translate(600, 312)">
+      <path d="M 0 0 L 168 -48 A 175 175 0 0 1 168 48 Z" fill="url(#sweep)">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.2s" repeatCount="indefinite" />
+      </path>
+      <line x1="0" y1="0" x2="168" y2="0" stroke="#00ff9c" stroke-width="1.6" opacity="0.85">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.2s" repeatCount="indefinite" />
+      </line>
+    </g>
+  </g>
+
+  
+  <g transform="translate(322, 488)" font-family="monospace" font-size="9.5" fill="#9fbdb2">
+    <circle cx="0" cy="0" r="3" fill="#00ff9c" /><text x="10" y="3">ISS</text>
+    <circle cx="54" cy="0" r="3" fill="#ff4d4d" /><text x="64" y="3">HIJACK</text>
+    <circle cx="122" cy="0" r="3" fill="#fbbf24" /><text x="132" y="3">OUTAGE</text>
+    <circle cx="192" cy="0" r="3" fill="#38bdf8" /><text x="202" y="3">SCAN</text>
+    <circle cx="252" cy="0" r="3" fill="#c084fc" /><text x="262" y="3">EARTHQUAKE</text>
+  </g>
+
+  
+  <g transform="translate(906, 82)" font-family="monospace">
+    
+    <rect width="276" height="122" rx="4" fill="url(#panel)" stroke="#163d32" />
+    <text x="12" y="19" fill="#9fbdb2" font-size="10" font-weight="bold">BGP · HIJACKS</text>
+    <text x="264" y="19" text-anchor="end" fill="#ff5e5e" font-size="9">CF RADAR</text>
+    <g font-size="9">
+      <text x="12" y="38" fill="#6b8f83">ASN</text><text x="62" y="38" fill="#6b8f83">CC</text><text x="90" y="38" fill="#6b8f83">ISP</text><text x="264" y="38" text-anchor="end" fill="#6b8f83">AGO</text>
+      <text x="12" y="56" fill="#ff6b6b">AS26...</text><text x="62" y="56" fill="#ebfff7">US</text><text x="90" y="56" fill="#c7e3d9">HOSTANERO</text><text x="264" y="56" text-anchor="end" fill="#6b8f83">1h</text>
+      <text x="12" y="74" fill="#ff6b6b">AS32...</text><text x="62" y="74" fill="#ebfff7">US</text><text x="90" y="74" fill="#c7e3d9">SUBRIGO CORP</text><text x="264" y="74" text-anchor="end" fill="#6b8f83">3d</text>
+      <text x="12" y="92" fill="#fbbf24">AS932</text><text x="62" y="92" fill="#ebfff7">HK</text><text x="90" y="92" fill="#c7e3d9">VH Global Ltd</text><text x="264" y="92" text-anchor="end" fill="#6b8f83">3d</text>
+      <text x="12" y="110" fill="#fbbf24">AS21...</text><text x="62" y="110" fill="#ebfff7">NL</text><text x="90" y="110" fill="#c7e3d9">A1 Internet B.V.</text><text x="264" y="110" text-anchor="end" fill="#6b8f83">3d</text>
+    </g>
+
+    
+    <rect y="130" width="276" height="106" rx="4" fill="url(#panel)" stroke="#163d32" />
+    <text x="12" y="149" fill="#9fbdb2" font-size="10" font-weight="bold">OUTAGES · CF RADAR</text>
+    <g font-size="9">
+      <text x="12" y="168" fill="#6b8f83">CC</text><text x="48" y="168" fill="#6b8f83">CAUSE</text><text x="180" y="168" fill="#6b8f83">STATE</text><text x="264" y="168" text-anchor="end" fill="#6b8f83">AGE</text>
+      <text x="12" y="186" fill="#ebfff7">PF</text><text x="48" y="186" fill="#fbbf24">POWER_OUTAGE</text><text x="180" y="186" fill="#00ff9c">ended</text><text x="264" y="186" text-anchor="end" fill="#6b8f83">23d</text>
+      <text x="12" y="204" fill="#ebfff7">PY</text><text x="48" y="204" fill="#7be3bc">WEATHER</text><text x="180" y="204" fill="#00ff9c">ended</text><text x="264" y="204" text-anchor="end" fill="#6b8f83">18d</text>
+      <text x="12" y="222" fill="#ebfff7">--</text><text x="48" y="222" fill="#c7e3d9">SOFTWARE</text><text x="180" y="222" fill="#00ff9c">ended</text><text x="264" y="222" text-anchor="end" fill="#6b8f83">13d</text>
+    </g>
+
+    
+    <rect y="244" width="276" height="122" rx="4" fill="url(#panel)" stroke="#163d32" />
+    <text x="12" y="263" fill="#9fbdb2" font-size="10" font-weight="bold">KEV · CISA EXPLOITED</text>
+    <text x="264" y="263" text-anchor="end" fill="#ff5e5e" font-size="9">cisa.gov</text>
+    <g font-size="9">
+      <text x="12" y="284" fill="#00ff9c">CVE-2024-27834</text><text x="150" y="284" fill="#c7e3d9">Apple</text><text x="264" y="284" text-anchor="end" fill="#6b8f83">2026-1..</text>
+      <text x="12" y="302" fill="#00ff9c">CVE-2025-19060</text><text x="150" y="302" fill="#c7e3d9">SonicWall</text><text x="264" y="302" text-anchor="end" fill="#6b8f83">2026-1..</text>
+      <text x="12" y="320" fill="#00ff9c">CVE-2025-10269</text><text x="150" y="320" fill="#c7e3d9">GPUStack</text><text x="264" y="320" text-anchor="end" fill="#6b8f83">2026-1..</text>
+      <text x="12" y="338" fill="#00ff9c">CVE-2025-11677</text><text x="150" y="338" fill="#c7e3d9">SignalWire</text><text x="264" y="338" text-anchor="end" fill="#6b8f83">2026-1..</text>
+      <text x="12" y="356" fill="#00ff9c">CVE-2025-12321</text><text x="150" y="356" fill="#c7e3d9">IBM Aspera</text><text x="264" y="356" text-anchor="end" fill="#6b8f83">2026-1..</text>
+    </g>
+
+    
+    <rect y="374" width="276" height="92" rx="4" fill="url(#panel)" stroke="#5c1a1a" />
+    <text x="12" y="393" fill="#ff6b6b" font-size="10" font-weight="bold">RANSOMWARE · VICTIMS</text>
+    <g font-size="9.5">
+      <text x="12" y="416" fill="#ebfff7">Reddy Neumann Brown</text><text x="264" y="416" text-anchor="end" fill="#ff6b6b">everest</text>
+      <text x="12" y="436" fill="#6b8f83">SOURCE: ransomware.live · 15m sweep</text>
+      <text x="12" y="454" fill="#fca5a5">ALERTING: AES-256 ENCRYPTED</text>
+    </g>
+  </g>
+
+  
+  <rect x="12" y="556" width="1176" height="28" rx="3" fill="#040e0c" stroke="#163d32" />
+  <g clip-path="url(#tickerClip)" font-family="monospace" font-size="10" fill="#7be3bc">
+    <text x="0" y="574">
+      CVE-2026-160557 · MEDIUM 47s   //   CVE-2026-160558 · HIGH 47s   //   CVE-2026-160559 · MEDIUM 47s   //   CVE-2026-160560 · HIGH 47s   //   CVE-2026-160561 · CRITICAL 12s   //   BGP HIJACK DETECTED
+      <animateTransform attributeName="transform" type="translate" from="1200 0" to="-1100 0" dur="18s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <g transform="translate(18, 598)" font-family="monospace" font-size="9.5">
+    <text x="0" y="0" fill="#6b8f83">SOURCE FEED:</text>
+    <text x="90" y="0" fill="#00ff9c">● WS live</text>
+    <text x="165" y="0" fill="#00ff9c">● BTC live</text>
+    <text x="245" y="0" fill="#00ff9c">● ETH live</text>
+    <text x="325" y="0" fill="#4fd1a5">● ISS 10s</text>
+    <text x="405" y="0" fill="#fbbf24">● SWPC 1m</text>
+    <text x="485" y="0" fill="#4fd1a5">● USGS 1m</text>
+    <text x="565" y="0" fill="#4fd1a5">● NVD 2h</text>
+    <text x="640" y="0" fill="#ff5e5e">● KEV 1h</text>
+    <text x="715" y="0" fill="#ff5e5e">● RANSOM 15m</text>
+    <text x="815" y="0" fill="#fbbf24">● BGP 5m</text>
+    <text x="890" y="0" fill="#fbbf24">● OUTAGE 5m</text>
+    <text x="985" y="0" fill="#38bdf8">● DSHIELD 1h</text>
+    <text x="1085" y="0" fill="#c084fc">● WIKI 5m</text>
+  </g>
+</svg>
