@@ -13,7 +13,7 @@ RUN go mod download
 COPY backend/ ./
 
 # Build the main server binary (adjust ./cmd/... if your main package is in a subfolder)
-RUN CGO_ENABLED=0 GOOS=linux go build -o /app/server ./cmd/...
+RUN CGO_ENABLED=0 GOOS=linux go build -o /app/server ./cmd/api
 
 # Runtime stage
 FROM alpine:3.21
