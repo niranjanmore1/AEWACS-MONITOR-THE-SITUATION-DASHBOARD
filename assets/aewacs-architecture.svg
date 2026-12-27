@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020806" />
+      <stop offset="50%" stop-color="#061410" />
+      <stop offset="100%" stop-color="#020609" />
+    </linearGradient>
+
+    <filter id="glowGreen" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowRed" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0d2e24" stroke-width="0.7" />
+    </pattern>
+
+    
+    <path id="p1" d="M 235 125 C 285 125, 290 195, 345 195" />
+    <path id="p2" d="M 235 215 L 345 215" />
+    <path id="p3" d="M 235 305 C 285 305, 290 235, 345 235" />
+
+    <path id="p4" d="M 480 150 L 480 96" />
+    <path id="p5" d="M 480 280 L 480 324" />
+    <path id="p6" d="M 615 195 L 705 140" />
+    <path id="p7" d="M 615 235 L 705 290" />
+
+    <path id="p8" d="M 845 140 C 890 140, 895 205, 915 205" />
+    <path id="p9" d="M 845 290 C 890 290, 895 225, 915 225" />
+  </defs>
+
+  
+  <rect width="1120" height="430" rx="10" fill="url(#bg)" stroke="#134e3e" stroke-width="1.5" />
+  <rect width="1120" height="430" rx="10" fill="url(#grid)" opacity="0.65" />
+
+  
+  <g stroke="#00ff9c" stroke-width="2" fill="none" opacity="0.75">
+    <path d="M 14 36 L 14 14 L 36 14" />
+    <path d="M 1106 36 L 1106 14 L 1084 14" />
+    <path d="M 14 394 L 14 416 L 36 416" />
+    <path d="M 1106 394 L 1106 416 L 1084 416" />
+  </g>
+
+  
+  <g font-family="monospace">
+    <text x="34" y="38" fill="#00ff9c" font-size="13" font-weight="bold" letter-spacing="1.6">
+      AEWACS // SYSTEM ARCHITECTURE &amp; LIVE TELEMETRY PIPELINE
+    </text>
+    <text x="1086" y="38" text-anchor="end" fill="#4fd1a5" font-size="10.5" letter-spacing="1.2">
+      SUB-SECOND WS FAN-OUT // BRIN + REDIS + AES-256
+    </text>
+    <line x1="34" y1="48" x2="1086" y2="48" stroke="#134e3e" stroke-width="1" />
+  </g>
+
+  
+  <g fill="none" stroke="#1f6b54" stroke-width="2" stroke-dasharray="6 4">
+    <use href="#p1" />
+    <use href="#p2" />
+    <use href="#p3" />
+    <use href="#p4" stroke="#991b1b" />
+    <use href="#p5" />
+    <use href="#p6" />
+    <use href="#p7" />
+    <use href="#p8" />
+    <use href="#p9" />
+  </g>
+
+  
+  <g filter="url(#glowGreen)">
+    <circle r="4" fill="#00ff9c"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#p1" /></animateMotion></circle>
+    <circle r="4" fill="#00ff9c"><animateMotion dur="1.9s" begin="0.4s" repeatCount="indefinite"><mpath href="#p2" /></animateMotion></circle>
+    <circle r="4" fill="#00ff9c"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite"><mpath href="#p3" /></animateMotion></circle>
+    <circle r="4" fill="#4fd1a5"><animateMotion dur="2.0s" repeatCount="indefinite"><mpath href="#p5" /></animateMotion></circle>
+    <circle r="4" fill="#00ff9c"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#p6" /></animateMotion></circle>
+    <circle r="4" fill="#00ff9c"><animateMotion dur="1.8s" begin="0.5s" repeatCount="indefinite"><mpath href="#p7" /></animateMotion></circle>
+    <circle r="4" fill="#00ff9c"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#p8" /></animateMotion></circle>
+    <circle r="4" fill="#00ff9c"><animateMotion dur="1.6s" begin="0.6s" repeatCount="indefinite"><mpath href="#p9" /></animateMotion></circle>
+  </g>
+  <g filter="url(#glowRed)">
+    <circle r="4" fill="#ff4d4d"><animateMotion dur="1.5s" repeatCount="indefinite"><mpath href="#p4" /></animateMotion></circle>
+  </g>
+
+  
+  <g font-family="monospace">
+    <rect x="35" y="92" width="200" height="66" rx="6" fill="#071a14" stroke="#1f6b54" stroke-width="1.3" />
+    <text x="135" y="117" text-anchor="middle" fill="#00ff9c" font-size="12" font-weight="bold">CYBER &amp; ROUTING</text>
+    <text x="135" y="135" text-anchor="middle" fill="#9fbdb2" font-size="10">DShield • CF Radar • BGP</text>
+    <text x="135" y="149" text-anchor="middle" fill="#9fbdb2" font-size="10">NVD • CISA KEV • Ransom</text>
+
+    <rect x="35" y="182" width="200" height="66" rx="6" fill="#071a14" stroke="#1f6b54" stroke-width="1.3" />
+    <text x="135" y="207" text-anchor="middle" fill="#00ff9c" font-size="12" font-weight="bold">SPACE &amp; GEOPHYSICS</text>
+    <text x="135" y="225" text-anchor="middle" fill="#9fbdb2" font-size="10">USGS Quakes • NOAA SWPC</text>
+    <text x="135" y="239" text-anchor="middle" fill="#9fbdb2" font-size="10">ISS • CelesTrak (10s/24h)</text>
+
+    <rect x="35" y="272" width="200" height="66" rx="6" fill="#071a14" stroke="#1f6b54" stroke-width="1.3" />
+    <text x="135" y="297" text-anchor="middle" fill="#00ff9c" font-size="12" font-weight="bold">WORLD &amp; MARKETS</text>
+    <text x="135" y="315" text-anchor="middle" fill="#9fbdb2" font-size="10">Coinbase WS (BTC/ETH)</text>
+    <text x="135" y="329" text-anchor="middle" fill="#9fbdb2" font-size="10">GDELT v2 • Wiki • AbuseIPDB</text>
+  </g>
+
+  
+  <g font-family="monospace">
+    <rect x="365" y="58" width="230" height="38" rx="6" fill="#210c0c" stroke="#ff4d4d" stroke-width="1.3" />
+    <circle cx="384" cy="77" r="4" fill="#ff4d4d">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="488" y="74" text-anchor="middle" fill="#ff6b6b" font-size="11" font-weight="bold">AES-256 ALERT ENGINE</text>
+    <text x="488" y="88" text-anchor="middle" fill="#fca5a5" font-size="9.5">Telegram • Discord • Audio Chimes</text>
+  </g>
+
+  
+  <g font-family="monospace" filter="url(#glowGreen)">
+    <rect x="345" y="150" width="270" height="130" rx="8" fill="#062119" stroke="#00ff9c" stroke-width="2" />
+  </g>
+  <g font-family="monospace">
+    <text x="480" y="182" text-anchor="middle" fill="#ebfff7" font-size="15" font-weight="bold">GO 1.25+ BACKEND CORE</text>
+    <line x1="370" y1="192" x2="590" y2="192" stroke="#1f6b54" stroke-width="1" />
+    <text x="480" y="213" text-anchor="middle" fill="#00ff9c" font-size="11">errgroup Collector Fleet</text>
+    <text x="480" y="232" text-anchor="middle" fill="#7be3bc" font-size="10.5">Circuit Breakers &amp; Event Bus</text>
+    <text x="480" y="251" text-anchor="middle" fill="#7be3bc" font-size="10.5">coder/websocket Fan-Out</text>
+    <text x="480" y="269" text-anchor="middle" fill="#fbbf24" font-size="9.5">chi v5 • Argon2id • Ed25519 JWT</text>
+  </g>
+
+  
+  <g font-family="monospace">
+    <rect x="365" y="324" width="230" height="46" rx="6" fill="#071a14" stroke="#1f6b54" stroke-width="1.3" />
+    <text x="480" y="344" text-anchor="middle" fill="#4fd1a5" font-size="11" font-weight="bold">DOCKER + NGINX + CF TUNNEL</text>
+    <text x="480" y="359" text-anchor="middle" fill="#9fbdb2" font-size="9.5">Multi-stage builds • goose migrations</text>
+  </g>
+
+  
+  <g font-family="monospace">
+    <rect x="705" y="102" width="140" height="76" rx="6" fill="#071a14" stroke="#00ff9c" stroke-width="1.3" />
+    <text x="775" y="128" text-anchor="middle" fill="#00ff9c" font-size="12" font-weight="bold">POSTGRESQL 18</text>
+    <text x="775" y="146" text-anchor="middle" fill="#7be3bc" font-size="10">BRIN Time-Series</text>
+    <text x="775" y="162" text-anchor="middle" fill="#9fbdb2" font-size="9.5">pgxpool • Append</text>
+
+    <rect x="705" y="252" width="140" height="76" rx="6" fill="#071a14" stroke="#1f6b54" stroke-width="1.3" />
+    <text x="775" y="278" text-anchor="middle" fill="#4fd1a5" font-size="12" font-weight="bold">REDIS 7 CACHE</text>
+    <text x="775" y="296" text-anchor="middle" fill="#9fbdb2" font-size="10">Deduplication</text>
+    <text x="775" y="312" text-anchor="middle" fill="#9fbdb2" font-size="9.5">Rate Limiting</text>
+  </g>
+
+  
+  <g font-family="monospace">
+    <rect x="915" y="138" width="170" height="154" rx="8" fill="#062119" stroke="#00ff9c" stroke-width="1.6" />
+    <circle cx="1000" cy="182" r="26" fill="none" stroke="#00ff9c" stroke-width="1.2" opacity="0.85" />
+    <ellipse cx="1000" cy="182" rx="26" ry="9" fill="none" stroke="#4fd1a5" stroke-width="0.9" />
+    <ellipse cx="1000" cy="182" rx="9" ry="26" fill="none" stroke="#4fd1a5" stroke-width="0.9" />
+    <circle cx="1000" cy="182" r="3" fill="#00ff9c">
+      <animate attributeName="r" values="2;5;2" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="1000" y="232" text-anchor="middle" fill="#ebfff7" font-size="12" font-weight="bold">REACT 19 + TS 5.9</text>
+    <text x="1000" y="250" text-anchor="middle" fill="#00ff9c" font-size="10.5">3D MapLibre Globe</text>
+    <text x="1000" y="266" text-anchor="middle" fill="#9fbdb2" font-size="9.5">TanStack • Zustand • D3</text>
+    <text x="1000" y="280" text-anchor="middle" fill="#9fbdb2" font-size="9">Vite • SCSS Modules</text>
+  </g>
+
+  
+  <g font-family="monospace" font-size="10" fill="#3da583" letter-spacing="1.2" opacity="0.85">
+    <text x="34" y="402">AEWACS-SOC // @niranjanmore1</text>
+    <text x="1086" y="402" text-anchor="end">ALL-ALTITUDE TELEMETRY PIPELINE // LIVE</text>
+  </g>
+</svg>
